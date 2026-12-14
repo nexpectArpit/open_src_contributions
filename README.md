@@ -1,10 +1,11 @@
 # Open Source Contributions
 
-## WikiEducationFoundation <!-- PRs: 25 -->
+## WikiEducationFoundation <!-- PRs: 26 -->
 
 | Repo | PR Title | Status |
 |------|----------|--------|
-| [WikiEduDashboard](https://github.com/WikiEducationFoundation/WikiEduDashboard/pulls?q=author%3AnexpectArpit) | [Add screen reader edit boundary announcements and hide highlight token spans](https://github.com/WikiEducationFoundation/WikiEduDashboard/pull/7022) | ![Merged](https://img.shields.io/badge/Merged-purple) |
+| [WikiEduDashboard](https://github.com/WikiEducationFoundation/WikiEduDashboard/pulls?q=author%3AnexpectArpit) | [Adding word-chunk tabbing and arrow-key paragraph navigation to ParsedArticle](https://github.com/WikiEducationFoundation/WikiEduDashboard/pull/7382) | ![Open](https://img.shields.io/badge/Open-green) |
+|  | [Add screen reader edit boundary announcements and hide highlight token spans](https://github.com/WikiEducationFoundation/WikiEduDashboard/pull/7022) | ![Merged](https://img.shields.io/badge/Merged-purple) |
 |  | [Add dynamic links to connected Wikimedia Event Center pages](https://github.com/WikiEducationFoundation/WikiEduDashboard/pull/7010) | ![Merged](https://img.shields.io/badge/Merged-purple) |
 |  | [ArticleViewer legend accessibility and scroll focus management](https://github.com/WikiEducationFoundation/WikiEduDashboard/pull/6945) | ![Merged](https://img.shields.io/badge/Merged-purple) |
 |  | [Update outdated LiftWing namespace comment in Replica](https://github.com/WikiEducationFoundation/WikiEduDashboard/pull/6914) | ![Merged](https://img.shields.io/badge/Merged-purple) |
@@ -91,14 +92,6 @@
 | Repo | PR Title | Status |
 |------|----------|--------|
 | [TheBestBookOn.com](https://github.com/Open-Book-Genome-Project/TheBestBookOn.com/pulls?q=author%3AnexpectArpit) | [Fix user profile 500 error on /users/{username}](https://github.com/Open-Book-Genome-Project/TheBestBookOn.com/pull/136) | ![Merged](https://img.shields.io/badge/Merged-purple) |
-
----
-
-## internetarchive <!-- PRs: 1 -->
-
-| Repo | PR Title | Status |
-|------|----------|--------|
-| [openlibrary](https://github.com/internetarchive/openlibrary/pulls?q=author%3AnexpectArpit) | [Feature/trending badge book pages](https://github.com/internetarchive/openlibrary/pull/11674) | ![Open](https://img.shields.io/badge/Open-green) |
 
 ---
 
